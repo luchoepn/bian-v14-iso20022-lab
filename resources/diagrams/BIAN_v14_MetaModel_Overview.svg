@@ -1,0 +1,340 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" bizzid="56685" width="29.22cm" height="18.22cm" viewBox="0 0 2922.00 1822.00" preserveAspectRatio="none">
+<style>
+.icon165140 {fill:none;stroke:#000000;stroke-width:8.23}
+.icon165143 {fill:none;stroke:#000000;stroke-width:8.23}
+.icon165141 {fill:none;stroke:#000000;stroke-width:8.23}
+.icon165147 {fill:none;stroke:#000000;stroke-width:8.23}
+.icon165151 {fill:none;stroke:#000000;stroke-width:8.23}
+.icon165148 {fill:none;stroke:#000000;stroke-width:8.23}
+.icon165150 {fill:none;stroke:#000000;stroke-width:8.23}
+.icon165146 {fill:none;stroke:#000000;stroke-width:8.23}
+.icon165149 {fill:none;stroke:#000000;stroke-width:8.23}
+.icon165145 {fill:none;stroke:#000000;stroke-width:8.23}
+.icon165144 {fill:none;stroke:#000000;stroke-width:8.23}
+.icon165142 {fill:none;stroke:#000000;stroke-width:8.23}
+.object717300 {fill:#ffffff;fill-opacity:0.00;stroke:none;stroke-width:3.00}
+.object717381 {fill:#ffffa6;stroke:#d9d936;stroke-width:3.00}
+.object165151 {fill:#b9ffb9;stroke:#47d947;stroke-width:6.00}
+.object165142 {fill:#e1e1e1;stroke:#bbbbbb;stroke-width:6.00}
+.object165150 {fill:#b9ffb9;stroke:#47d947;stroke-width:6.00}
+.object165145 {fill:#b9ffb9;stroke:#47d947;stroke-width:6.00}
+.object165148 {fill:#b9ffb9;stroke:#47d947;stroke-width:6.00}
+.object165140 {fill:#ffffa6;stroke:#d9d936;stroke-width:6.00}
+.object165146 {fill:#ffffa6;stroke:#d9d936;stroke-width:6.00}
+.object165144 {fill:#e1e1e1;stroke:#bbbbbb;stroke-width:6.00}
+.object165147 {fill:#b9ffb9;stroke:#47d947;stroke-width:6.00}
+.object165141 {fill:#b9ffb9;stroke:#47d947;stroke-width:6.00}
+.object165149 {fill:#b9ffb9;stroke:#47d947;stroke-width:6.00}
+.object717370 {fill:#80ff80;stroke:#16d916;stroke-width:3.00}
+.object165143 {fill:#b9ffb9;stroke:#47d947;stroke-width:6.00}
+</style>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<defs>
+<g id="symbol-MetaModels/ArchiMate/AllArchiMateView">
+<rect x="119.84" y="94.51" width="89.73" height="68.49" style="fill:#d6f8b8;stroke:#000;stroke-linejoin:round;stroke-width:4px"/>
+<polygon points="209.24 35.7 170.71 2 170.71 21.1 119.84 21.1 119.84 50.53 170.71 50.53 170.71 69.4 209.24 35.7" style="fill:#faf087;stroke:#000;stroke-linejoin:round;stroke-width:4px"/>
+<path d="M6.27,47.32h28.5V24.66H63.26V2h28.5V70H6.27Z" style="fill:#ffc685;stroke:#000;stroke-linejoin:round;stroke-width:4px"/>
+<path d="M34.77,47.32h57" style="fill:#ffc685;stroke:#000;stroke-linejoin:round;stroke-width:4px"/>
+<path d="M63.26,24.66h28.5" style="fill:#ffc685;stroke:#000;stroke-linejoin:round;stroke-width:4px"/>
+<path d="M34.77,47.32V70" style="fill:#ffc685;stroke:#000;stroke-linejoin:round;stroke-width:4px"/>
+<path d="M63.26,24.66V70" style="fill:#ffc685;stroke:#000;stroke-linejoin:round;stroke-width:4px"/>
+<path d="M17.08,105.37V95.26H92.49v67.4H17.08V149.18" style="fill:#b8e7fc;stroke:#000;stroke-linejoin:round;stroke-width:4px"/>
+<path d="M2,105.37H32.16v16.85H2Z" style="fill:#b8e7fc;stroke:#000;stroke-linejoin:round;stroke-width:4px"/>
+<path d="M2,132.33H32.16v16.85H2Z" style="fill:#b8e7fc;stroke:#000;stroke-linejoin:round;stroke-width:4px"/>
+<path d="M17.08,122.22v10.11" style="fill:#b8e7fc;stroke:#000;stroke-linejoin:round;stroke-width:4px"/>
+</g>
+<g id="symbol-MetaModels/ArchiMate/AllView">
+<rect x="119.84" y="94.51" width="89.73" height="68.49" style="fill:#d6f8b8;stroke:#000;stroke-linejoin:round;stroke-width:4px"/>
+<polygon points="209.24 35.7 170.71 2 170.71 21.1 119.84 21.1 119.84 50.53 170.71 50.53 170.71 69.4 209.24 35.7" style="fill:#faf087;stroke:#000;stroke-linejoin:round;stroke-width:4px"/>
+<path d="M6.27,47.32h28.5V24.66H63.26V2h28.5V70H6.27Z" style="fill:#ffc685;stroke:#000;stroke-linejoin:round;stroke-width:4px"/>
+<path d="M34.77,47.32h57" style="fill:#ffc685;stroke:#000;stroke-linejoin:round;stroke-width:4px"/>
+<path d="M63.26,24.66h28.5" style="fill:#ffc685;stroke:#000;stroke-linejoin:round;stroke-width:4px"/>
+<path d="M34.77,47.32V70" style="fill:#ffc685;stroke:#000;stroke-linejoin:round;stroke-width:4px"/>
+<path d="M63.26,24.66V70" style="fill:#ffc685;stroke:#000;stroke-linejoin:round;stroke-width:4px"/>
+<path d="M17.08,105.37V95.26H92.49v67.4H17.08V149.18" style="fill:#b8e7fc;stroke:#000;stroke-linejoin:round;stroke-width:4px"/>
+<path d="M2,105.37H32.16v16.85H2Z" style="fill:#b8e7fc;stroke:#000;stroke-linejoin:round;stroke-width:4px"/>
+<path d="M2,132.33H32.16v16.85H2Z" style="fill:#b8e7fc;stroke:#000;stroke-linejoin:round;stroke-width:4px"/>
+<path d="M17.08,122.22v10.11" style="fill:#b8e7fc;stroke:#000;stroke-linejoin:round;stroke-width:4px"/>
+</g>
+</defs>
+<style>
+.icon165140 {fill:none;stroke:#000000;stroke-width:8.23}
+.icon165143 {fill:none;stroke:#000000;stroke-width:8.23}
+.icon165141 {fill:none;stroke:#000000;stroke-width:8.23}
+.icon165147 {fill:none;stroke:#000000;stroke-width:8.23}
+.icon165151 {fill:none;stroke:#000000;stroke-width:8.23}
+.icon165148 {fill:none;stroke:#000000;stroke-width:8.23}
+.icon165150 {fill:none;stroke:#000000;stroke-width:8.23}
+.icon165146 {fill:none;stroke:#000000;stroke-width:8.23}
+.icon165149 {fill:none;stroke:#000000;stroke-width:8.23}
+.icon165145 {fill:none;stroke:#000000;stroke-width:8.23}
+.icon165144 {fill:none;stroke:#000000;stroke-width:8.23}
+.icon165142 {fill:none;stroke:#000000;stroke-width:8.23}
+.object717300 {fill:#ffffff;fill-opacity:0.00;stroke:none;stroke-width:3.00}
+.object717381 {fill:#ffffa6;stroke:#d9d936;stroke-width:3.00}
+.object165151 {fill:#b9ffb9;stroke:#47d947;stroke-width:6.00}
+.object165142 {fill:#e1e1e1;stroke:#bbbbbb;stroke-width:6.00}
+.object165150 {fill:#b9ffb9;stroke:#47d947;stroke-width:6.00}
+.object165145 {fill:#b9ffb9;stroke:#47d947;stroke-width:6.00}
+.object165148 {fill:#b9ffb9;stroke:#47d947;stroke-width:6.00}
+.object165140 {fill:#ffffa6;stroke:#d9d936;stroke-width:6.00}
+.object165146 {fill:#ffffa6;stroke:#d9d936;stroke-width:6.00}
+.object165144 {fill:#e1e1e1;stroke:#bbbbbb;stroke-width:6.00}
+.object165147 {fill:#b9ffb9;stroke:#47d947;stroke-width:6.00}
+.object165141 {fill:#b9ffb9;stroke:#47d947;stroke-width:6.00}
+.object165149 {fill:#b9ffb9;stroke:#47d947;stroke-width:6.00}
+.object717370 {fill:#80ff80;stroke:#16d916;stroke-width:3.00}
+.object165143 {fill:#b9ffb9;stroke:#47d947;stroke-width:6.00}
+</style>
+<defs>
+</defs>
+<g>
+<use xlink:href="#background"></use>
+<g bizzid="56685" bizzconcept="Canvas" bizztype="">
+<g bizzid="165142" bizzsemantic="56882" bizzconcept="AllView" bizztype="node" bizzsymbol="rectangle">
+<g class="object165142">
+<rect x="280.00" y="160.00" width="1220.00" height="180.00"/>
+</g>
+<use xlink:href="#object165142-report"></use>
+<g bizzid="icon165142" bizzconcept="icon" bizztype="node" bizzsymbol="MetaModels/ArchiMate/AllView">
+<g class="icon165142" transform=" translate(1445.000000, 170.000000) scale(0.213270,0.272727) translate(-0.000000, -0.000000)">
+<use xlink:href="#symbol-MetaModels/ArchiMate/AllView"></use>
+</g>
+</g>
+<g bizzid="label165142" bizzconcept="label" bizztype="text" bizzsymbol="text">
+<g font-family="arial" font-size="35.28" fill="#000000">
+<text x="615.50" y="261.50">BIAN Metamodel_Core View (Basic)</text>
+</g>
+</g>
+<use xlink:href="#object165142-lvl"></use>
+</g>
+<g bizzid="165144" bizzsemantic="56697" bizzconcept="AllView" bizztype="node" bizzsymbol="rectangle">
+<g class="object165144">
+<rect x="280.00" y="380.00" width="1220.00" height="180.00"/>
+</g>
+<use xlink:href="#object165144-report"></use>
+<g bizzid="icon165144" bizzconcept="icon" bizztype="node" bizzsymbol="MetaModels/ArchiMate/AllView">
+<g class="icon165144" transform=" translate(1445.000000, 390.000000) scale(0.213270,0.272727) translate(-0.000000, -0.000000)">
+<use xlink:href="#symbol-MetaModels/ArchiMate/AllView"></use>
+</g>
+</g>
+<g bizzid="label165144" bizzconcept="label" bizztype="text" bizzsymbol="text">
+<g font-family="arial" font-size="35.28" fill="#000000">
+<text x="563.00" y="481.50">BIAN Metamodel_Architecture Layers View</text>
+</g>
+</g>
+<use xlink:href="#object165144-lvl"></use>
+</g>
+<g bizzid="717370" bizzsemantic="717370" bizzconcept="ViewGraphic" bizztype="node" bizzsymbol="group">
+<g class="object717370">
+<path d="M 1195.00 680.00 v -60.00 h -915.00 v 60.00 h 1220.00 v 1040.00 h -1220.00 v -1040.00"/>
+</g>
+<use xlink:href="#object717370-report"></use>
+<g bizzid="label717370" bizzconcept="label" bizztype="text" bizzsymbol="text">
+<g font-family="arial" font-size="35.28" fill="#000000">
+<text x="290.00" y="662.00">BIAN Metamodel Viewpoints</text>
+</g>
+</g>
+<g bizzid="165150" bizzsemantic="56891" bizzconcept="AllView" bizztype="node" bizzsymbol="rectangle">
+<g class="object165150">
+<rect x="380.00" y="840.00" width="900.00" height="100.00"/>
+</g>
+<use xlink:href="#object165150-report"></use>
+<g bizzid="icon165150" bizzconcept="icon" bizztype="node" bizzsymbol="MetaModels/ArchiMate/AllView">
+<g class="icon165150" transform=" translate(1225.000000, 850.000000) scale(0.213270,0.272727) translate(-0.000000, -0.000000)">
+<use xlink:href="#symbol-MetaModels/ArchiMate/AllView"></use>
+</g>
+</g>
+<g bizzid="label165150" bizzconcept="label" bizztype="text" bizzsymbol="text">
+<g font-family="arial" font-size="35.28" fill="#000000">
+<text x="531.50" y="901.50">BIAN Metamodel_Service Domain View</text>
+</g>
+</g>
+<use xlink:href="#object165150-lvl"></use>
+</g>
+<g bizzid="165147" bizzsemantic="56667" bizzconcept="AllView" bizztype="node" bizzsymbol="rectangle">
+<g class="object165147">
+<rect x="380.00" y="960.00" width="900.00" height="100.00"/>
+</g>
+<use xlink:href="#object165147-report"></use>
+<g bizzid="icon165147" bizzconcept="icon" bizztype="node" bizzsymbol="MetaModels/ArchiMate/AllView">
+<g class="icon165147" transform=" translate(1225.000000, 970.000000) scale(0.213270,0.272727) translate(-0.000000, -0.000000)">
+<use xlink:href="#symbol-MetaModels/ArchiMate/AllView"></use>
+</g>
+</g>
+<g bizzid="label165147" bizzconcept="label" bizztype="text" bizzsymbol="text">
+<g font-family="arial" font-size="35.28" fill="#000000">
+<text x="486.00" y="1021.50">BIAN Metamodel_Control Record Model View</text>
+</g>
+</g>
+<use xlink:href="#object165147-lvl"></use>
+</g>
+<g bizzid="165151" bizzsemantic="56720" bizzconcept="AllView" bizztype="node" bizzsymbol="rectangle">
+<g class="object165151">
+<rect x="380.00" y="1080.00" width="900.00" height="100.00"/>
+</g>
+<use xlink:href="#object165151-report"></use>
+<g bizzid="icon165151" bizzconcept="icon" bizztype="node" bizzsymbol="MetaModels/ArchiMate/AllView">
+<g class="icon165151" transform=" translate(1225.000000, 1090.000000) scale(0.213270,0.272727) translate(-0.000000, -0.000000)">
+<use xlink:href="#symbol-MetaModels/ArchiMate/AllView"></use>
+</g>
+</g>
+<g bizzid="label165151" bizzconcept="label" bizztype="text" bizzsymbol="text">
+<g font-family="arial" font-size="35.28" fill="#000000">
+<text x="525.50" y="1141.50">BIAN Metamodel_Business Object View</text>
+</g>
+</g>
+<use xlink:href="#object165151-lvl"></use>
+</g>
+<g bizzid="165145" bizzsemantic="56694" bizzconcept="AllView" bizztype="node" bizzsymbol="rectangle">
+<g class="object165145">
+<rect x="380.00" y="1200.00" width="900.00" height="100.00"/>
+</g>
+<use xlink:href="#object165145-report"></use>
+<g bizzid="icon165145" bizzconcept="icon" bizztype="node" bizzsymbol="MetaModels/ArchiMate/AllView">
+<g class="icon165145" transform=" translate(1225.000000, 1210.000000) scale(0.213270,0.272727) translate(-0.000000, -0.000000)">
+<use xlink:href="#symbol-MetaModels/ArchiMate/AllView"></use>
+</g>
+</g>
+<g bizzid="label165145" bizzconcept="label" bizztype="text" bizzsymbol="text">
+<g font-family="arial" font-size="35.28" fill="#000000">
+<text x="515.50" y="1261.50">BIAN Metamodel_Service Operation View</text>
+</g>
+</g>
+<use xlink:href="#object165145-lvl"></use>
+</g>
+<g bizzid="165141" bizzsemantic="56861" bizzconcept="AllView" bizztype="node" bizzsymbol="rectangle">
+<g class="object165141">
+<rect x="380.00" y="720.00" width="900.00" height="100.00"/>
+</g>
+<use xlink:href="#object165141-report"></use>
+<g bizzid="icon165141" bizzconcept="icon" bizztype="node" bizzsymbol="MetaModels/ArchiMate/AllView">
+<g class="icon165141" transform=" translate(1225.000000, 730.000000) scale(0.213270,0.272727) translate(-0.000000, -0.000000)">
+<use xlink:href="#symbol-MetaModels/ArchiMate/AllView"></use>
+</g>
+</g>
+<g bizzid="label165141" bizzconcept="label" bizztype="text" bizzsymbol="text">
+<g font-family="arial" font-size="35.28" fill="#000000">
+<text x="506.50" y="781.50">BIAN Metamodel_Service Landscape View</text>
+</g>
+</g>
+<use xlink:href="#object165141-lvl"></use>
+</g>
+<g bizzid="165149" bizzsemantic="56852" bizzconcept="AllView" bizztype="node" bizzsymbol="rectangle">
+<g class="object165149">
+<rect x="380.00" y="1320.00" width="900.00" height="100.00"/>
+</g>
+<use xlink:href="#object165149-report"></use>
+<g bizzid="icon165149" bizzconcept="icon" bizztype="node" bizzsymbol="MetaModels/ArchiMate/AllView">
+<g class="icon165149" transform=" translate(1225.000000, 1330.000000) scale(0.213270,0.272727) translate(-0.000000, -0.000000)">
+<use xlink:href="#symbol-MetaModels/ArchiMate/AllView"></use>
+</g>
+</g>
+<g bizzid="label165149" bizzconcept="label" bizztype="text" bizzsymbol="text">
+<g font-family="arial" font-size="35.28" fill="#000000">
+<text x="553.50" y="1381.50">BIAN Metamodel_Event Driven View</text>
+</g>
+</g>
+<use xlink:href="#object165149-lvl"></use>
+</g>
+<g bizzid="165148" bizzsemantic="56706" bizzconcept="AllView" bizztype="node" bizzsymbol="rectangle">
+<g class="object165148">
+<rect x="380.00" y="1440.00" width="900.00" height="100.00"/>
+</g>
+<use xlink:href="#object165148-report"></use>
+<g bizzid="icon165148" bizzconcept="icon" bizztype="node" bizzsymbol="MetaModels/ArchiMate/AllView">
+<g class="icon165148" transform=" translate(1225.000000, 1450.000000) scale(0.213270,0.272727) translate(-0.000000, -0.000000)">
+<use xlink:href="#symbol-MetaModels/ArchiMate/AllView"></use>
+</g>
+</g>
+<g bizzid="label165148" bizzconcept="label" bizztype="text" bizzsymbol="text">
+<g font-family="arial" font-size="35.28" fill="#000000">
+<text x="513.00" y="1481.00">BIAN Metamodel_Business Scenario and </text>
+<text x="708.50" y="1522.00">Wireframe View</text>
+</g>
+</g>
+<use xlink:href="#object165148-lvl"></use>
+</g>
+<g bizzid="165143" bizzsemantic="56688" bizzconcept="AllView" bizztype="node" bizzsymbol="rectangle">
+<g class="object165143">
+<rect x="380.00" y="1560.00" width="900.00" height="100.00"/>
+</g>
+<use xlink:href="#object165143-report"></use>
+<g bizzid="icon165143" bizzconcept="icon" bizztype="node" bizzsymbol="MetaModels/ArchiMate/AllView">
+<g class="icon165143" transform=" translate(1225.000000, 1570.000000) scale(0.213270,0.272727) translate(-0.000000, -0.000000)">
+<use xlink:href="#symbol-MetaModels/ArchiMate/AllView"></use>
+</g>
+</g>
+<g bizzid="label165143" bizzconcept="label" bizztype="text" bizzsymbol="text">
+<g font-family="arial" font-size="35.28" fill="#000000">
+<text x="502.50" y="1621.50">BIAN Metamodel_Business Capability View</text>
+</g>
+</g>
+<use xlink:href="#object165143-lvl"></use>
+</g>
+<use xlink:href="#object717370-lvl"></use>
+</g>
+<g bizzid="717381" bizzsemantic="717381" bizzconcept="ViewGraphic" bizztype="node" bizzsymbol="group">
+<g class="object717381">
+<path d="M 2515.00 680.00 v -60.00 h -915.00 v 60.00 h 1220.00 v 360.00 h -1220.00 v -360.00"/>
+</g>
+<use xlink:href="#object717381-report"></use>
+<g bizzid="label717381" bizzconcept="label" bizztype="text" bizzsymbol="text">
+<g font-family="arial" font-size="35.28" fill="#000000">
+<text x="1610.00" y="662.00">BIAN Metamodel Mapping Viewpoint</text>
+</g>
+</g>
+<g bizzid="165146" bizzsemantic="56911" bizzconcept="AllArchiMateView" bizztype="node" bizzsymbol="rectangle">
+<g class="object165146">
+<rect x="1620.00" y="740.00" width="1160.00" height="120.00"/>
+</g>
+<use xlink:href="#object165146-report"></use>
+<g bizzid="icon165146" bizzconcept="icon" bizztype="node" bizzsymbol="MetaModels/ArchiMate/AllArchiMateView">
+<g class="icon165146" transform=" translate(2725.000000, 750.000000) scale(0.213270,0.272727) translate(-0.000000, -0.000000)">
+<use xlink:href="#symbol-MetaModels/ArchiMate/AllArchiMateView"></use>
+</g>
+</g>
+<g bizzid="label165146" bizzconcept="label" bizztype="text" bizzsymbol="text">
+<g font-family="arial" font-size="35.28" fill="#000000">
+<text x="1860.00" y="811.50">Functional Pattern_ Generic Artifact Diagram</text>
+</g>
+</g>
+<use xlink:href="#object165146-lvl"></use>
+</g>
+<g bizzid="165140" bizzsemantic="56700" bizzconcept="AllArchiMateView" bizztype="node" bizzsymbol="rectangle">
+<g class="object165140">
+<rect x="1620.00" y="880.00" width="1160.00" height="120.00"/>
+</g>
+<use xlink:href="#object165140-report"></use>
+<g bizzid="icon165140" bizzconcept="icon" bizztype="node" bizzsymbol="MetaModels/ArchiMate/AllArchiMateView">
+<g class="icon165140" transform=" translate(2725.000000, 890.000000) scale(0.213270,0.272727) translate(-0.000000, -0.000000)">
+<use xlink:href="#symbol-MetaModels/ArchiMate/AllArchiMateView"></use>
+</g>
+</g>
+<g bizzid="label165140" bizzconcept="label" bizztype="text" bizzsymbol="text">
+<g font-family="arial" font-size="35.28" fill="#000000">
+<text x="1733.50" y="931.00">Functional Pattern_ Generic Artifact_ Behavior Qualifier Type </text>
+<text x="2136.00" y="972.00">Diagram</text>
+</g>
+</g>
+<use xlink:href="#object165140-lvl"></use>
+</g>
+<use xlink:href="#object717381-lvl"></use>
+</g>
+<g bizzid="717300" bizzsemantic="717300" bizzconcept="ViewGraphic" bizztype="node" bizzsymbol="rectangle">
+<g class="object717300">
+<rect x="280.00" y="40.00" width="1980.00" height="160.00"/>
+</g>
+<use xlink:href="#object717300-report"></use>
+<g bizzid="label717300" bizzconcept="label" bizztype="text" bizzsymbol="text">
+<g font-family="arial" font-size="56.44" fill="#000000" font-weight="bold">
+<text x="334.00" y="102.00">BIAN Banking Industry Architecture Metamodel Diagrams version 14.0</text>
+</g>
+</g>
+<use xlink:href="#object717300-lvl"></use>
+</g>
+</g>
+<use xlink:href="#foreground"></use>
+</g>
+</svg>

@@ -2,6 +2,10 @@
 
 Repositorio técnico de estudio y referencia práctica sobre la aplicación del estándar **BIAN (Banking Industry Architecture Network) v14.0** alineado con mensajes financieros **ISO 20022** y especificaciones **OpenAPI 3.0**, con foco práctico en el dominio `Accounts` (`Current Account`, `Savings Account`, `Position Keeping`).
 
+## Modelo de Referencia BIAN v14.0
+
+![BIAN Banking Industry Architecture Reference Model v14.0](./resources/diagrams/BIAN%20Banking%20Industry%20Architecture%20Reference%20Model%20version%2014.0.png)
+
 ## Estructura del Laboratorio
 
 | Módulo | Carpeta | Enfoque Técnico | Estado |
@@ -12,9 +16,17 @@ Repositorio técnico de estudio y referencia práctica sobre la aplicación del 
 | **04** | `04-diagramas-y-mapping/` | Diagramas de secuencia/componentes (`.drawio`) y matrices de mapping técnico | En curso |
 | **05** | `05-gobierno-y-proyecto-final/` | Gobierno de APIs semánticas y caso práctico end-to-end | Pendiente |
 
+```mermaid
+flowchart LR
+    M1["01. Fundamentos<br/>Service Landscape + ISO 20022"] --> M2["02. Artefactos y APIs<br/>BOM, CR, BQ, AT"]
+    M2 --> M3["03. Contratos OpenAPI 3.0<br/>Current Account + camt.054"]
+    M3 --> M4["04. Diagramas y Mapping<br/>.drawio + Matriz Core-BIAN-ISO"]
+    M4 --> M5["05. Gobierno y Proyecto Final<br/>Versionamiento, FAPI, End-to-End"]
+```
+
 ## Documentación Consolidada y Recursos
 * **Guía consolidada (Módulos 01–03):** [BIAN_v14_ISO20022_Guia_Consolidada_M1_M3.md](./BIAN_v14_ISO20022_Guia_Consolidada_M1_M3.md)
-* **Diagrama de referencia BIAN v14.0:** `resources/diagrams/BIAN Banking Industry Architecture Reference Model version 14.0.png`
+* **Catálogo de diagramas oficiales (`resources/diagrams/`):** [resources/diagrams/README.md](./resources/diagrams/README.md)
 
 ## Referencias Oficiales Base
 * **Portal Interactivo BIAN Service Landscape v14.0:** https://bian.org/servicelandscape-14-0-0/
