@@ -1,0 +1,47 @@
+{
+  "BankToCustomerDebitCreditNotification": {
+    "GroupHeader": {
+      "MessageIdentification": "MSG-20261210-001",
+      "CreationDateTime": "2026-12-10T18:00:00-05:00"
+    },
+    "Notification": {
+      "Identification": "NOTIF-CAF-2026-0009812",
+      "Account": {
+        "Identification": {
+          "Other": {
+            "Identification": "2200458912"
+          }
+        },
+        "Type": {
+          "Code": "CACC"
+        },
+        "Currency": "USD"
+      },
+      "Entry": [
+        {
+          "Amount": {
+            "Value": 1250.00,
+            "Currency": "USD"
+          },
+          "CreditDebitIndicator": "CRDT",
+          "Status": {
+            "Code": "BOOK"
+          },
+          "BookingDate": {
+            "Date": "2026-12-10"
+          },
+          "EntryDetails": {
+            "TransactionDetails": {
+              "References": {
+                "EndToEndIdentification": "E2E-PAY-2026-88412"
+              },
+              "RemittanceInformation": {
+                "Unstructured": "Pago de factura servicios arquitectura"
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

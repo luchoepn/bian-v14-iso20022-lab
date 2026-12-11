@@ -1,0 +1,209 @@
+openapi: 3.0.3
+info:
+  title: BIAN v14 - Current Account Service Domain (ISO 20022 Aligned)
+  version: 14.0.0
+  description: Contrato OpenAPI 3.0 de referencia para el Service Domain Current Account alineado con estándares semánticos BIAN v14 e ISO 20022.
+servers:
+  - url: https://api.banco-ejemplo.ec/bian-v14/current-account/v1
+paths:
+  /current-account-facility/initiate:
+    post:
+      summary: Initiate - Apertura de una nueva Cuenta Corriente
+      operationId: initiateCurrentAccountFacility
+      parameters:
+        - name: x-correlation-id
+          in: header
+          required: true
+          schema:
+            type: string
+            format: uuid
+        - name: Idempotency-Key
+          in: header
+          required: true
+          schema:
+            type: string
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/InitiateCurrentAccountRequest'
+      responses:
+        '201':
+          description: Cuenta corriente iniciada exitosamente
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/InitiateCurrentAccountResponse'
+  /current-account-facility/{cr-id}/retrieve:
+    get:
+      summary: Retrieve - Consulta de detalles y saldo de Cuenta Corriente
+      operationId: retrieveCurrentAccountFacility
+      parameters:
+        - name: cr-id
+          in: path
+          required: true
+          description: Identificador único del Control Record (CurrentAccountFacility)
+          schema:
+            type: string
+        - name: x-correlation-id
+          in: header
+          required: true
+          schema:
+            type: string
+            format: uuid
+      responses:
+        '200':
+          description: Información recuperada exitosamente
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/RetrieveCurrentAccountResponse'
+  /current-account-facility/{cr-id}/depositsandwithdrawals/execute:
+    post:
+      summary: Execute - Ejecución de depósito o retiro en Cuenta Corriente
+      operationId: executeDepositsAndWithdrawals
+      parameters:
+        - name: cr-id
+          in: path
+          required: true
+          schema:
+            type: string
+        - name: x-correlation-id
+          in: header
+          required: true
+          schema:
+            type: string
+            format: uuid
+        - name: Idempotency-Key
+          in: header
+          required: true
+          schema:
+            type: string
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/ExecuteDepositWithdrawalRequest'
+      responses:
+        '200':
+          description: Movimiento ejecutado exitosamente
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/ExecuteDepositWithdrawalResponse'
+components:
+  schemas:
+    InitiateCurrentAccountRequest:
+      type: object
+      required:
+        - CurrentAccountFacility
+      properties:
+        CurrentAccountFacility:
+          type: object
+          required:
+            - ProductInstanceReference
+            - CustomerReference
+            - AccountCurrency
+          properties:
+            ProductInstanceReference:
+              type: string
+              example: "PROD-CA-CORP-001"
+            CustomerReference:
+              type: string
+              example: "CUST-EC-1710029384"
+            AccountCurrency:
+              type: string
+              description: Código de moneda ISO 4217
+              example: "USD"
+            AccountType:
+              type: string
+              description: Código de tipo de cuenta ISO 20022 (CACC = Current Account)
+              example: "CACC"
+    InitiateCurrentAccountResponse:
+      type: object
+      properties:
+        CurrentAccountFacility:
+          type: object
+          properties:
+            CurrentAccountFacilityReference:
+              type: string
+              example: "CAF-2026-0009812"
+            AccountIdentification:
+              type: string
+              example: "2200458912"
+            FacilityStatus:
+              type: string
+              example: "Active"
+    RetrieveCurrentAccountResponse:
+      type: object
+      properties:
+        CurrentAccountFacility:
+          type: object
+          properties:
+            CurrentAccountFacilityReference:
+              type: string
+              example: "CAF-2026-0009812"
+            AccountIdentification:
+              type: string
+              example: "2200458912"
+            AccountCurrency:
+              type: string
+              example: "USD"
+            AvailableBalance:
+              type: number
+              format: double
+              example: 15420.50
+            BookedBalance:
+              type: number
+              format: double
+              example: 15420.50
+    ExecuteDepositWithdrawalRequest:
+      type: object
+      required:
+        - DepositsandWithdrawals
+      properties:
+        DepositsandWithdrawals:
+          type: object
+          required:
+            - CreditDebitIndicator
+            - TransactionAmount
+            - AccountCurrency
+            - EndToEndIdentification
+          properties:
+            CreditDebitIndicator:
+              type: string
+              enum: [CRDT, DBIT]
+              description: Indicador ISO 20022 (CRDT = Crédito/Depósito, DBIT = Débito/Retiro)
+              example: "CRDT"
+            TransactionAmount:
+              type: number
+              format: double
+              example: 1250.00
+            AccountCurrency:
+              type: string
+              example: "USD"
+            EndToEndIdentification:
+              type: string
+              example: "E2E-PAY-2026-88412"
+            RemittanceInformation:
+              type: string
+              example: "Abono por servicios profesionales"
+    ExecuteDepositWithdrawalResponse:
+      type: object
+      properties:
+        DepositsandWithdrawals:
+          type: object
+          properties:
+            TransactionReference:
+              type: string
+              example: "TXN-20261210-99123"
+            BookingStatus:
+              type: string
+              description: Código de estado ISO 20022 (BOOK = Booked)
+              example: "BOOK"
+            NewAvailableBalance:
+              type: number
+              format: double
+              example: 16670.50
